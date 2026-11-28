@@ -10,7 +10,7 @@ As principais decisões foram:
 - Consulta de empréstimos por membro: implementei a consulta dos empréstimos ativos, apresentando o livro, a data prevista para devolução e a situação do empréstimo.
 - Também optei por utilizar Optional nas validações de IDs e nas consultas de livros e membros, evitando trabalhar diretamente com valores nulos.
 
-2. Alterações realizadas no projeto
+# 2. Alterações realizadas no projeto:
 Na classe LibraryService, implementei os métodos:
 
 - availableCopies(): calcula a quantidade de exemplares disponíveis.
@@ -21,14 +21,14 @@ Na classe LibraryService, implementei os métodos:
 
 Na classe Main, implementei o tratamento dos comandos buscar, emprestar, devolver e membro, além de atualizar o comando listar para apresentar a quantidade de exemplares disponíveis.
 
-3. O que ficou de fora
+# 3. O que ficou de fora:
 As quatro tarefas obrigatórias foram contempladas na implementação apresentada.
 
 Os itens bônus não foram priorizados nesta entrega:
 
 - Testes automatizados: não foram ampliados nesta etapa. Seria importante adicionar testes unitários para as principais regras de negócio, especialmente limites de empréstimos, atrasos, disponibilidade e devoluções.
 
-4. O que faria diferente com mais tempo
+# 4. O que faria diferente com mais tempo
 Com mais tempo, priorizaria a evolução da implementação nos seguintes pontos:
 
 - Testes unitários: criaria testes para os cenários de sucesso e recusa de empréstimos e devoluções, garantindo que as regras de negócio continuem funcionando após futuras alterações.
@@ -37,7 +37,7 @@ Com mais tempo, priorizaria a evolução da implementação nos seguintes pontos
 
 - Criar relatório de atrasos: implementaria um comando atrasados para mostrar todos os empréstimos vencidos, agrupados por membro.Também poderia mostrar quantos dias cada empréstimo está atrasado.
 
-5. Considerações finais
+# 5. Considerações finais
 A implementação buscou priorizar a legibilidade, a separação de responsabilidades e a aplicação correta das regras de negócio.
 
 Procurei utilizar recursos nativos do Java 25, sem adicionar bibliotecas externas.
