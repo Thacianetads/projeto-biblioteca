@@ -1,5 +1,5 @@
 # ENTREGA — Prova Prática Transações | Biblioteca (Java)
-1. Decisões técnicas
+# 1. Decisões técnicas:
 As regras de negócio ficaram concentradas na classe LibraryService, enquanto a interação com o usuário e a exibição das informações continuam sob responsabilidade da camada cli, seguindo a organização já existente.
 
 As principais decisões foram:
